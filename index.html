@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name — Designer & Developer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ====== Header / Navbar ====== -->
+  <header>
+    <div class="container navbar">
+      <h2 class="logo">YourName</h2>
+      <nav>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====== Hero ====== -->
+  <section id="home" class="hero container">
+    <h1>Hello, I'm <span style="color: var(--primary)">Your Name</span></h1>
+    <p>
+      I’m a web developer and designer passionate about creating modern, clean, and user-friendly websites.
+      Take a look at my work and let’s build something amazing together!
+    </p>
+    <a href="#portfolio" class="btn btn-primary">View My Work</a>
+    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+  </section>
+
+  <!-- ====== About ====== -->
+  <section id="about" class="about container">
+    <div>
+      <h2>About Me</h2>
+      <p>
+        I specialize in front-end development and UI/UX design, crafting experiences that are both
+        visually appealing and highly functional. With a background in design and coding, I bridge
+        the gap between aesthetics and usability.
+      </p>
+      <p>
+        Skills: HTML, CSS, JavaScript, React, Responsive Design, Accessibility
+      </p>
+    </div>
+    <img src="https://via.placeholder.com/400x400" alt="Your portrait photo" />
+  </section>
+
+  <!-- ====== Portfolio ====== -->
+  <section id="portfolio" class="container">
+    <h2>Portfolio</h2>
+    <p>Here are some of my favorite projects:</p>
+    <div class="grid">
+      <!-- Project Card 1 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/600x360?text=Project+1" alt="Project 1 screenshot" />
+        <div class="card-body">
+          <h3>Project One</h3>
+          <p>A modern landing page design with responsive layout and smooth animations.</p>
+        </div>
+      </div>
+      <!-- Project Card 2 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/600x360?text=Project+2" alt="Project 2 screenshot" />
+        <div class="card-body">
+          <h3>Project Two</h3>
+          <p>A custom-built React web app with API integration and interactive dashboards.</p>
+        </div>
+      </div>
+      <!-- Project Card 3 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/600x360?text=Project+3" alt="Project 3 screenshot" />
+        <div class="card-body">
+          <h3>Project Three</h3>
+          <p>A portfolio CMS design system with reusable components and dark mode support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Contact ====== -->
+  <section id="contact" class="container">
+    <h2>Contact</h2>
+    <p>Let’s work together! Fill out the form below or email me directly at <a
+        href="mailto:you@example.com">you@example.com</a>.</p>
+    <form>
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Your full name" required />
+
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="you@example.com" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">↑</button>
+  
+  <script>
+    // Auto-update footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>
